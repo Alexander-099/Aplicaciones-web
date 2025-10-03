@@ -1,0 +1,32 @@
+<HTML>
+	<head>
+		<title> frutas </title>
+	</head>
+	
+	<body>
+	<p>
+	<span style="color: red; font_family;arial; font_size; 24px;"> Las frutas son alimentos que provienen de los arboles y plantas, y que son ricos en vitaminas, minerales, antioxidantes y fibra <br> son un grupo de alimentos que pueden ser dulces, semidulces o acidos <br> se recomiendo consumir al menos 3 frutas al dia </span> </p>
+	</p>
+	<br>
+	<p>
+	<span style="color: red; font_family;calibri; font_size; 18px;"> El consumo de fruta aporta pocas calorías y un porcentaje alto de agua (entre 80 y 95 % de su peso fresco), por lo que facilita la hidratación del organismo <br> como aliento, la fruta raliza aportes a la dieta que son de suma importancia para la salud humana <br> cabe destacar que algunas frutas al no poseer el caractreristico sabor a dulce o agridulces se consumen como hortalizas o verdura y muchos los clasifican como aquellas </span> </p>
+	<br>
+	<p>
+	<span style="color: red; font_family;courier; font_size; 27px;"> la velocidad de maduración y la vida en postcosecha no se asocia con el carácter climatérico o no climatérico de la fruta <br> mad el 80% y hasta el 90% de la composicion de la fruta es agua <br> debido a este alto porcentaje de agua y a los aromas de su composicion, las frutas llegan a ser muy refrescantes </span> </p>
+	<br>
+	<ul>
+	<li>Son ricas en vitaminas, como la C, B1, B3, y muchas contienen vitamina A </li>
+	<li> Contienen minerales como fósforo, calcio, magnesio, hierro, azufre, sodio y potasio <li>
+	<li>Son ricas en fibra dietética, principalmente pectinas y hemicelulosa </li>
+	<li>Ayudan a los niños a crecer y apoyan el bienestar físico, mental y social </li>
+	</ul>
+	<br>
+	<ol>
+	<il>llega a ser una fuente de fibra, que favorece un transito intestinal y reduce el colesterol</il>
+	<il> ricas en agua, lo que ayuda a mantener el cuerpo hidratado <il>
+	<il>a veces dulces, con pocas calorias y apenas aporte de grasas </il>
+	<il> la fresa es la unica fruta que tiene las semillas en el exterior </il>
+	</ol>
+	
+	</body>
+	</HTML>
